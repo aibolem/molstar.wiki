@@ -99,3 +99,67 @@ https://aibolem.github.io/molstar/viewer/?snapshot-url=https://aibolem.github.io
 <img width="1015" height="607" alt="image" src="https://github.com/user-attachments/assets/41af6c5c-3e04-4e16-8591-0da6f50056a2" />
 
 
+[Intra-chain restraints](https://www.researchgate.net/figure/An-MD-snapshot-of-cellohexaose-chain-with-restraints-inducing-two-kinds-of-intrachain_fig1_281114969)
+
+<img width="850" height="242" alt="image" src="https://github.com/user-attachments/assets/700a863a-f002-47a2-84fa-d95ea0eb08c8" />
+
+An MD snapshot of cellohexaose chain with restraints inducing two kinds of intrachain HB's: O3-H· · · O5 and O2-H· · · O6. All such HB's are represented by dashed lines. The O and C atoms are in red and gray colors respectively.
+
+https://aibolem.github.io/molstar/mol-view-spec/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0bbd83ee-846d-4ddb-a41e-f7297c64fc4e" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b265bccf-e7e6-435e-ab0d-dc5d9219f2dd" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/078dcae8-59f3-4870-9b8b-957e65d3291d" />
+
+___
+
+.mvsj
+___
+
+
+more examples @ https://github.com/aibolem/molstar/tree/master/mol-view-spec/examples
+
+
+```
+https://aibolem.github.io/molstar/viewer
+
+```
+
++ 
+
+
+ ```
+?mvs-url=
+
+```
+
+then link with one of example .mvsj file name
+
+```
+https://aibolem.github.io/molstar/mol-view-spec/examples/basic/state.mvsj
+
+```
+
+and
+
+```
+&mvs-format=mvsj&hide-controls=1
+
+```
+
+so we get next long link:
+
+### https://aibolem.github.io/molstar/viewer?mvs-url=https://aibolem.github.io/molstar/mol-view-spec/examples/basic/state.mvsj&mvs-format=mvsj&hide-controls=1
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/845565b8-791f-404a-bbde-7d11b6e6cbeb" />
+
+
+then volume and segmentations with live examples, just click on them
+
+https://aibolem.github.io/molstar/volumes-and-segmentations/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0991d2ec-fb90-4176-9af2-069b79a10e79" />
+
+https://aibolem.github.io/molstar/molstar-volseg/index.html?cvsx-url=https://rawcdn.githack.com/molstar/molstar-volseg/2c677ab0f1b7b7d27f292e0bd209de83e732d216/vs_toolkit/sample_cvsx/emd-1832.cvsx
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36c18ed8-751e-4a41-b106-d746d7b33c64" />
