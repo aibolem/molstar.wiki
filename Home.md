@@ -72,3 +72,10 @@ https://github.com/aibolem/molstar/tree/master/demos/states
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4fedbcae-53a8-4f81-bd48-96013105654f" />
 
+massor av installingar på vänster sidan.
+
+that what we see in the middle of the molecule
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36331d8f-267f-4a53-9788-db61885e3df4" />
+
+
