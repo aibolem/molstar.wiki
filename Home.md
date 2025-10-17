@@ -61,10 +61,13 @@ https://aibolem.github.io/molstar/demos/states/
 
 ```
 
-# so we get long link, there we can change file name from repositoriets file list lokated @: https://github.com/aibolem/molstar/tree/master/demos/states
+# so we get long link, there we can change file name from repositoriets file list lokated @: 
 
 
-https://aibolem.github.io/molstar/viewer/?snapshot-url=https://aibolem.github.io/molstar/demos/states/zikaem.molx&snapshot-url-type=molx
+https://github.com/aibolem/molstar/tree/master/demos/states
+
+
+### https://aibolem.github.io/molstar/viewer/?snapshot-url=https://aibolem.github.io/molstar/demos/states/zikaem.molx&snapshot-url-type=molx
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4fedbcae-53a8-4f81-bd48-96013105654f" />
