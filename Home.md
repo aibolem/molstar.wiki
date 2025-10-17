@@ -18,6 +18,8 @@ https://aibolem.github.io/molstar/demos/ihm-restraints/index.html
 
 # whole cartoon series at kinase story; just click play button & enjoy uPp to 11 frames
 
+## there are other storys too on right uPper side, in dropdown menu
+
 https://aibolem.github.io/molstar/demos/mvs-stories/index.html?story=kinase
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7553909e-c4b4-4618-966e-e8dc33637fce" />
