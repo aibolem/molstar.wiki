@@ -159,7 +159,28 @@ then volume and segmentations with live examples, just click on them
 https://aibolem.github.io/molstar/volumes-and-segmentations/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0991d2ec-fb90-4176-9af2-069b79a10e79" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36c18ed8-751e-4a41-b106-d746d7b33c64" />
+
+or buil link on that way with outher file url
 
 https://aibolem.github.io/molstar/molstar-volseg/index.html?cvsx-url=https://rawcdn.githack.com/molstar/molstar-volseg/2c677ab0f1b7b7d27f292e0bd209de83e732d216/vs_toolkit/sample_cvsx/emd-1832.cvsx
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36c18ed8-751e-4a41-b106-d746d7b33c64" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a0aacb33-72bf-482e-8992-158ef191f168" />
+
+
+### Mesoscale exploreer
+
+https://aibolem.github.io/molstar/me/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e124f8d5-f9c2-4bec-a5b9-e7c825b7207b" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ea51d677-7ad8-4db8-930d-0eb334724ec5" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/405c6120-9df9-4123-a1bf-f67f015c4bb1" />
+
+on https://aibolem.github.io/molstar/ we have more links wit Visual Studio coder extensions like that, with long description
+
+"dzama lee ИА iЯА" = 'Arian Jamasb (badge of "gan" modeled geschichtes by G.C.U. Geo ComPOSARC Unioჼ, sience 928 A.C. (ja, und keine sorge! astro satelites existes allways, sience first ones arrived, untill they preparate h²o or O² etc ... untill peoples or puples arrival ... 
+
+https://marketplace.visualstudio.com/items?itemName=ArianJamasb.protein-viewer
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e28f506f-8a0b-4d58-8a3d-800a6855168d" />
+
