@@ -1,5 +1,9 @@
 [Welcome to the molstar wiki!](https://github.com/aibolem/molstar/wiki/Home/)
 
+lokalt:  L:/WEBB_OFFLINE/chem/emolviewer
+
+L:\Clones_github\3d3emolstar\
+
 https://aibolem.github.io/molstar/
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/aba64a27-67ae-415e-aa0f-25ce2359c952" />
