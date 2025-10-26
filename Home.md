@@ -1,6 +1,6 @@
 [Welcome to the molstar wiki!](https://github.com/aibolem/molstar/wiki/Home/)
 
-ㅎრას ფროტონებო?
+ㅎრას ფროტონებო? 
 
 https://aibolem.github.io/molstar/dev/illumination/themass%26photonf/The_mass_of_the_photon.pdf
 
@@ -192,3 +192,54 @@ https://marketplace.visualstudio.com/items?itemName=ArianJamasb.protein-viewer
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e28f506f-8a0b-4d58-8a3d-800a6855168d" />
 
+
+
+ㅎAbout PhOтОнი мАсс
+
+2. General theory of massive photon electromagnetism
+
+Electromagnetic phenomena in vacuum are characterized by two three-dimensional vector
+fields, the electric and magnetic fields, E(x,t) and B(x,t), which are subject to Maxwell’s
+equations and which can also be thought of as the classical limit (limit in large quantum
+numbers) of a quantum mechanical description in terms of photons. The photon mass is
+ordinarily assumed to be exactly zero in Maxwell’s electromagnetic field theory, which is
+based on gauge invariance. If gauge invariance is abandoned, a mass term can be added to
+the Lagrangian density for the electromagnetic field in a unique way (Greiner and Reinhardt
+1996):
+
+L = − 1
+4µ0
+FµνF µν − jµAµ +
+µ2
+γ
+2µ0
+AµAµ, (2.1)
+where µ−1
+
+γ is a characteristic length associated with the photon rest mass, Aµ and jµ are
+the four-dimensional vector potential (A, iφ/c) and four-dimensional vector current density
+(J, icρ), with φ and A denoting the scalar and vector potentials, and ρ and J are the charge
+and current densities, respectively. µ0 is the permeability constant of free space and Fµν is the
+antisymmetric field strength tensor. It is connected to the vector potential through
+Fµν = ∂Aν
+∂xµ
+− ∂Aµ
+∂xν
+. (2.2)
+The variation of Lagrangian density with respect to Aµ yields the Proca equation (Proca
+1930a,b,c, 1931, 1936a,b,c,d, 1937, 1938, de Broglie 1940):
+∂Fµν
+∂xν
++ µ2
+γ Aµ = µ0Jµ. (2.3)
+Substituting equation (2.2) into (2.3), we obtain the wave equation of the Proca vector field Aµ:
+( − µ2
+γ )Aµ = −µ0Jµ, (2.4)
+where the d’Alembertian symbol  is shorthand for ∇2 − ∂2/∂(ct)2. In free space,
+equation (2.4) reduces to
+( − µ2
+γ )Aµ = 0, (2.5)
+which is essentially the Klein–Gordon equation for the photon. The parameter µγ could be
+interpreted as the photon rest mass mγ , with
+mγ = µγ h¯
+c
