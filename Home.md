@@ -1,5 +1,7 @@
 [Welcome to the molstar wiki!](https://github.com/aibolem/molstar/wiki/Home/)
 
+ㅎრას ფროტონებო?
+
 https://aibolem.github.io/molstar/dev/illumination/themass%26photonf/The_mass_of_the_photon.pdf
 
 lokalt:  L:/WEBB_OFFLINE/chem/emolviewer
